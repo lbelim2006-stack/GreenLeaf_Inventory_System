@@ -4,7 +4,7 @@ from pathlib import Path
 
 # Database location
 BASE_DIR = Path(__file__).resolve().parent.parent
-DB_PATH = BASE_DIR / "data" / "greenleaf.db"
+DB_PATH = BASE_DIR / "greenleaf.db"
 
 
 def get_connection():
